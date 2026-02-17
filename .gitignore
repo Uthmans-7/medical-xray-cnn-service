@@ -1,0 +1,8 @@
+.venv/
+data/
+ml_models/*.keras
+__pycache__/
+.env
+.ipynb_checkpoints/
+data/
+chest_xray/

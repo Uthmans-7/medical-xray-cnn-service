@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn
+tensorflow
+numpy
+pillow
+sqlmodel
+slowapi
+kaggle
+#scikit-learn
